@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1300 720" width="1300" height="720" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333">
+  <defs>
+    <style>
+      .c{fill:#fff;stroke:#777;stroke-width:1.2}
+      .k{fill:#e4e4e4;stroke:#777;stroke-width:1.2}
+      .s{fill:#555}
+      .b{font-weight:700}
+      .y{fill:#666;font-size:11px}
+      .h{fill:#ddd}
+      .n{fill:#222}
+      .nt{fill:#fff;font-size:11px;font-weight:700;text-anchor:middle}
+      .m{text-anchor:middle}
+    </style>
+    <g id="ust">
+      <rect class="k" x="12" y="12" width="20" height="20"/>
+      <text class="b" x="40" y="27" font-size="14">Kütüphane</text>
+      <rect class="c" x="256" y="10" width="28" height="26" rx="5"/>
+      <text class="m" x="270" y="27">☾</text>
+      <rect class="c" x="12" y="44" width="276" height="30" rx="6"/>
+      <text class="y" x="24" y="63">Kitap, yazar ya da konu ara…</text>
+      <text x="16" y="96">Katalog</text>
+      <text x="72" y="96">Favoriler (0)</text>
+      <text x="156" y="96">Öneriler</text>
+      <text x="220" y="96">Keşif</text>
+      <line x1="0" y1="106" x2="300" y2="106" stroke="#777"/>
+    </g>
+    <g id="kart">
+      <rect class="c" width="132" height="86" rx="6"/>
+      <rect class="h" width="4" height="86"/>
+      <text class="b" x="12" y="20">Kitap adı</text>
+      <text class="y" x="12" y="37">Yazar</text>
+      <circle class="s" cx="15" cy="67" r="3"/>
+      <text class="y" x="22" y="71">Durum</text>
+      <text x="108" y="72" font-size="15">♡</text>
+    </g>
+    <g id="satir">
+      <rect class="h" width="252" height="6"/>
+      <rect class="h" y="13" width="252" height="6"/>
+      <rect class="h" y="26" width="190" height="6"/>
+    </g>
+    <g id="bilgi">
+      <rect class="k" width="44" height="30" rx="4"/>
+      <rect class="k" x="50" width="44" height="30" rx="4"/>
+      <rect class="k" y="36" width="44" height="30" rx="4"/>
+      <rect class="k" x="50" y="36" width="44" height="30" rx="4"/>
+      <text class="y m" x="22" y="19">Yıl</text>
+      <text class="y m" x="72" y="19">Sayfa</text>
+      <text class="y m" x="22" y="55">Puan</text>
+      <text class="y m" x="72" y="55">Raf</text>
+    </g>
+  </defs>
+
+  <rect width="1300" height="720" fill="#fff"/>
+
+  <!-- A: Katalog -->
+  <g transform="translate(20 50)">
+    <text class="b" y="-14" font-size="14">A. Katalog</text>
+    <rect class="c" width="300" height="640" rx="14"/>
+    <use xlink:href="#ust"/>
+    <line x1="16" y1="104" x2="58" y2="104" stroke="#222" stroke-width="3"/>
+    <rect class="k" x="12" y="118" width="84" height="30" rx="6"/>
+    <text class="b" x="30" y="138">Filtreler</text>
+    <text class="y" x="232" y="138">112 kitap</text>
+    <use xlink:href="#kart" x="12" y="162"/><use xlink:href="#kart" x="156" y="162"/>
+    <use xlink:href="#kart" x="12" y="258"/><use xlink:href="#kart" x="156" y="258"/>
+    <use xlink:href="#kart" x="12" y="354"/><use xlink:href="#kart" x="156" y="354"/>
+    <use xlink:href="#kart" x="12" y="450"/><use xlink:href="#kart" x="156" y="450"/>
+    <use xlink:href="#kart" x="12" y="546"/><use xlink:href="#kart" x="156" y="546"/>
+    <circle class="n" cx="288" cy="59" r="9"/><text class="nt" x="288" y="63">1</text>
+    <circle class="n" cx="280" cy="96" r="9"/><text class="nt" x="280" y="100">2</text>
+    <circle class="n" cx="104" cy="133" r="9"/><text class="nt" x="104" y="137">3</text>
+    <circle class="n" cx="144" cy="205" r="9"/><text class="nt" x="144" y="209">4</text>
+  </g>
+
+  <!-- B: Detay penceresi -->
+  <g transform="translate(340 50)">
+    <text class="b" y="-14" font-size="14">B. Detay penceresi</text>
+    <rect x="0" y="0" width="300" height="640" rx="14" fill="#bbb" stroke="#777"/>
+    <rect class="c" y="44" width="300" height="596" rx="14"/>
+    <circle class="c" cx="274" cy="68" r="14"/><text class="m" x="274" y="72">✕</text>
+    <rect class="k" x="16" y="62" width="80" height="120" rx="6"/>
+    <text class="y m" x="56" y="124">Kapak</text>
+    <text class="y" x="108" y="74">KATEGORİ</text>
+    <text class="b" x="108" y="94" font-size="15">Kitap adı</text>
+    <text x="108" y="111">Yazar</text>
+    <use xlink:href="#bilgi" x="108" y="120"/>
+    <rect class="k" x="16" y="196" width="268" height="88" rx="8"/>
+    <text class="b" x="28" y="216">Ödünç durumu</text>
+    <text class="y" x="28" y="232">İade tarihi · kalan gün</text>
+    <rect class="c" x="28" y="242" width="116" height="32" rx="6"/><text class="m" x="86" y="262">Ödünç al</text>
+    <rect class="c" x="154" y="242" width="118" height="32" rx="6"/><text class="m" x="213" y="262">Favorilere ekle</text>
+    <text class="b y" x="16" y="306">ÖZET (en fazla 6 cümle)</text>
+    <use xlink:href="#satir" x="16" y="318"/>
+    <use xlink:href="#satir" x="16" y="358"/>
+    <rect class="c" x="16" y="402" width="56" height="24" rx="5"/><text class="y m" x="44" y="418">#etiket</text>
+    <rect class="c" x="80" y="402" width="56" height="24" rx="5"/><text class="y m" x="108" y="418">#etiket</text>
+    <text class="b y" x="16" y="450">BENZER KİTAPLAR</text>
+    <rect class="k" x="16" y="462" width="60" height="90" rx="4"/>
+    <rect class="k" x="84" y="462" width="60" height="90" rx="4"/>
+    <rect class="k" x="152" y="462" width="60" height="90" rx="4"/>
+    <rect class="k" x="220" y="462" width="60" height="90" rx="4"/>
+    <circle class="n" cx="16" cy="62" r="9"/><text class="nt" x="16" y="66">5</text>
+    <circle class="n" cx="284" cy="212" r="9"/><text class="nt" x="284" y="216">6</text>
+    <circle class="n" cx="276" cy="306" r="9"/><text class="nt" x="276" y="310">7</text>
+    <circle class="n" cx="284" cy="507" r="9"/><text class="nt" x="284" y="511">8</text>
+  </g>
+
+  <!-- C: Kesif kuyrugu -->
+  <g transform="translate(660 50)">
+    <text class="b" y="-14" font-size="14">C. Keşif Kuyruğu</text>
+    <rect class="c" width="300" height="640" rx="14"/>
+    <use xlink:href="#ust"/>
+    <line x1="220" y1="104" x2="250" y2="104" stroke="#222" stroke-width="3"/>
+    <text class="y" x="12" y="130">Keşif kuyruğu · Kitap 1 / 10</text>
+    <rect class="h" x="12" y="140" width="276" height="5"/>
+    <rect class="s" x="12" y="140" width="28" height="5"/>
+    <rect class="c" x="12" y="154" width="276" height="372" rx="8"/>
+    <rect class="k" x="24" y="166" width="80" height="120" rx="6"/>
+    <text class="y m" x="64" y="228">Kapak</text>
+    <text class="y" x="116" y="178">KATEGORİ</text>
+    <text class="b" x="116" y="197" font-size="15">Kitap adı</text>
+    <text x="116" y="214">Yazar</text>
+    <use xlink:href="#bilgi" x="116" y="222"/>
+    <text class="y" x="24" y="312">Neden önerildi: "arama" ile eşleşiyor</text>
+    <rect class="k" x="24" y="322" width="252" height="46" rx="6"/>
+    <text class="b" x="34" y="341">Ödünç durumu</text>
+    <text class="y" x="34" y="357">Kopya veya kalan gün</text>
+    <text class="b y" x="24" y="388">ÖZET</text>
+    <use xlink:href="#satir" x="24" y="398"/>
+    <use xlink:href="#satir" x="24" y="438"/>
+    <text x="24" y="498" text-decoration="underline">Tüm ayrıntılar</text>
+    <line x1="0" y1="536" x2="300" y2="536" stroke="#777"/>
+    <rect class="c" x="12" y="546" width="134" height="36" rx="6"/><text class="m" x="79" y="568">İlgilenmiyorum</text>
+    <rect class="c" x="154" y="546" width="134" height="36" rx="6"/><text class="m" x="221" y="568">♡ Favorilere ekle</text>
+    <rect class="c" x="12" y="590" width="134" height="36" rx="6"/><text class="m" x="79" y="612">Önceki</text>
+    <rect class="k" x="154" y="590" width="134" height="36" rx="6"/><text class="b m" x="221" y="612">Sonraki</text>
+    <circle class="n" cx="288" cy="130" r="9"/><text class="nt" x="288" y="134">9</text>
+    <circle class="n" cx="276" cy="308" r="9"/><text class="nt" x="276" y="312">10</text>
+    <circle class="n" cx="288" cy="536" r="9"/><text class="nt" x="288" y="540">11</text>
+  </g>
+
+  <!-- D: Kuyruk sonu -->
+  <g transform="translate(980 50)">
+    <text class="b" y="-14" font-size="14">D. Kuyruk sonu</text>
+    <rect class="c" width="300" height="640" rx="14"/>
+    <use xlink:href="#ust"/>
+    <line x1="220" y1="104" x2="250" y2="104" stroke="#222" stroke-width="3"/>
+    <text class="y" x="12" y="130">Keşif kuyruğu tamamlandı</text>
+    <rect class="c" x="12" y="146" width="276" height="340" rx="10" stroke-dasharray="5 4"/>
+    <circle class="k" cx="150" cy="196" r="24"/><text class="m" x="150" y="202" font-size="18">✓</text>
+    <text class="b m" x="150" y="246" font-size="15">Keşif kuyruğu bitti</text>
+    <text class="y m" x="150" y="268">10 kitap: X favori, Y ilgilenilmedi</text>
+    <rect class="k" x="32" y="286" width="236" height="36" rx="6"/><text class="b m" x="150" y="308">Yeni kuyruk başlat</text>
+    <rect class="c" x="32" y="330" width="236" height="36" rx="6"/><text class="m" x="150" y="352">Favorilerime git</text>
+    <rect class="c" x="32" y="374" width="236" height="36" rx="6"/><text class="m" x="150" y="396">Son kitaba dön</text>
+    <text class="m" x="150" y="436" text-decoration="underline">Arama geçmişini temizle</text>
+    <text class="m" x="150" y="458" text-decoration="underline">İlgilenmediklerimi sıfırla</text>
+    <circle class="n" cx="276" cy="304" r="9"/><text class="nt" x="276" y="308">12</text>
+    <circle class="n" cx="276" cy="447" r="9"/><text class="nt" x="276" y="451">13</text>
+  </g>
+</svg>

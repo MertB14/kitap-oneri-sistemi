@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 640" width="1040" height="640" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#333">
+  <defs>
+    <style>
+      .c{fill:#fff;stroke:#777;stroke-width:1.2}
+      .k{fill:#e4e4e4;stroke:#777;stroke-width:1.2}
+      .s{fill:#555}
+      .b{font-weight:700}
+      .y{fill:#666;font-size:11px}
+      .h{fill:#ddd}
+      .n{fill:#222}
+      .nt{fill:#fff;font-size:11px;font-weight:700;text-anchor:middle}
+      .m{text-anchor:middle}
+    </style>
+    <g id="kart">
+      <rect class="c" width="170" height="104" rx="6"/>
+      <rect class="h" width="4" height="104"/>
+      <text class="b" x="14" y="24">Kitap adı</text>
+      <text class="y" x="14" y="42">Yazar</text>
+      <circle class="s" cx="17" cy="84" r="3"/>
+      <text class="y" x="24" y="88">Durum</text>
+      <text x="146" y="89" font-size="15">♡</text>
+    </g>
+  </defs>
+  <rect width="1040" height="640" fill="#fff"/>
+  <rect class="c" x="10" y="10" width="1020" height="620" rx="8"/>
+  <rect class="k" x="30" y="26" width="24" height="24"/>
+  <text class="b" x="62" y="38" font-size="14">Kütüphane</text>
+  <text class="y" x="62" y="52">Akıllı arama ve öneriler</text>
+  <rect class="c" x="280" y="24" width="480" height="32" rx="6"/>
+  <text class="y" x="296" y="44">Kitap, yazar ya da konu ara…</text>
+  <rect class="c" x="980" y="24" width="30" height="30" rx="6"/><text class="m" x="995" y="43">☾</text>
+  <text class="b" x="34" y="86">Katalog</text>
+  <text x="94" y="86">Favoriler (0)</text>
+  <text x="184" y="86">Öneriler</text>
+  <text x="252" y="86">Keşif Kuyruğu</text>
+  <line x1="30" y1="94" x2="78" y2="94" stroke="#222" stroke-width="3"/>
+  <line x1="10" y1="96" x2="1030" y2="96" stroke="#777"/>
+
+  <text class="b" x="30" y="124" font-size="14">Filtreler</text>
+  <rect class="k" x="30" y="136" width="34" height="18" rx="9"/>
+  <text x="72" y="150">Sadece rafta olanlar</text>
+  <text class="y b" x="30" y="180">KATEGORİ</text>
+  <rect class="k" x="30" y="190" width="54" height="24" rx="12"/><text class="y m" x="57" y="206">Tümü</text>
+  <rect class="c" x="90" y="190" width="72" height="24" rx="12"/><text class="y m" x="126" y="206">Kategori</text>
+  <rect class="c" x="30" y="220" width="72" height="24" rx="12"/><text class="y m" x="66" y="236">Kategori</text>
+  <rect class="c" x="108" y="220" width="72" height="24" rx="12"/><text class="y m" x="144" y="236">Kategori</text>
+  <rect class="c" x="30" y="250" width="72" height="24" rx="12"/><text class="y m" x="66" y="266">Kategori</text>
+  <rect class="c" x="108" y="250" width="72" height="24" rx="12"/><text class="y m" x="144" y="266">Kategori</text>
+  <text class="y m" x="105" y="294">⋮ 14 kategori</text>
+  <text class="y b" x="30" y="324">YAZAR</text>
+  <rect class="c" x="30" y="334" width="180" height="32" rx="6"/><text x="42" y="354">Tüm yazarlar ▾</text>
+  <text class="y b" x="30" y="392">SIRALAMA</text>
+  <rect class="c" x="30" y="402" width="180" height="32" rx="6"/><text x="42" y="422">En alakalı ▾</text>
+  <rect class="c" x="30" y="450" width="180" height="32" rx="6"/><text class="m" x="120" y="470">Filtreleri temizle</text>
+
+  <text class="y" x="240" y="124"><tspan class="b">112</tspan> kitap</text>
+  <use xlink:href="#kart" x="240" y="140"/><use xlink:href="#kart" x="422" y="140"/><use xlink:href="#kart" x="604" y="140"/><use xlink:href="#kart" x="786" y="140"/>
+  <use xlink:href="#kart" x="240" y="256"/><use xlink:href="#kart" x="422" y="256"/><use xlink:href="#kart" x="604" y="256"/><use xlink:href="#kart" x="786" y="256"/>
+  <use xlink:href="#kart" x="240" y="372"/><use xlink:href="#kart" x="422" y="372"/><use xlink:href="#kart" x="604" y="372"/><use xlink:href="#kart" x="786" y="372"/>
+  <use xlink:href="#kart" x="240" y="488"/><use xlink:href="#kart" x="422" y="488"/><use xlink:href="#kart" x="604" y="488"/><use xlink:href="#kart" x="786" y="488"/>
+
+  <circle class="n" cx="772" cy="40" r="9"/><text class="nt" x="772" y="44">1</text>
+  <circle class="n" cx="350" cy="82" r="9"/><text class="nt" x="350" y="86">2</text>
+  <circle class="n" cx="94" cy="120" r="9"/><text class="nt" x="94" y="124">3</text>
+  <circle class="n" cx="222" cy="192" r="9"/><text class="nt" x="222" y="196">4</text>
+  <circle class="n" cx="300" cy="120" r="9"/><text class="nt" x="300" y="124">5</text>
+</svg>

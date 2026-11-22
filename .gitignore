@@ -1,0 +1,27 @@
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör
+.vscode/*
+!.vscode/launch.json
+.idea/
+
+# Gizli bilgiler ve ortam dosyaları
+.env
+.env.*
+*.key
+*.pem
+
+# Görüşme ses kayıtları ve ham notlar (paylaşılmamalı)
+*.mp3
+*.m4a
+*.wav
+*.ogg
+ham-notlar/
+
+# Geçici dosyalar
+node_modules/
+*.log
+*.tmp
