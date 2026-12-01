@@ -15,32 +15,38 @@ Kod karşılıkları `css/style.css` dosyasının başındaki renk değişkenler
 
 ## 2. Görsel sistem
 
+### Marka
+
+Ürünün adı **Rafine**: *raf* (kitap rafı) ile *rafine* (arıtılmış, özenli) kelimelerinin birleşimi. Ad, kalabalık bir katalogdan okura uygun olanı süzme fikrini taşır. Slogan: *Kitabını bul, sıradakini keşfet.*
+
+Logo, mürekkep mavisi bir karo içinde bir raf ve üzerinde üç kitap sırtından oluşur. Üçüncü kitap öne eğilmiştir; bu, raftan çekilen kitabı anlatır. Sağ üstteki amber kıvılcım akıllı öneriyi temsil eder. Logonun ve tüm görsel sistemin ayrıntıları [DESIGN.md](../DESIGN.md) dosyasındadır.
+
 ### Renkler
 
 | Rol | Değişken | Açık tema | Koyu tema |
 |-----|----------|-----------|-----------|
-| Zemin | `--zemin` | `#f4f5f2` | `#15181b` |
-| Yüzey | `--yuzey` | `#fafbf8` | `#1c2024` |
-| Ana metin | `--metin` | `#2c3135` | `#d3d7da` |
-| Soluk metin | `--metin-3` | `#646b71` | `#8b939a` |
-| Çizgi | `--cizgi` | `#e0e3dc` | `#2c3237` |
-| Vurgu | `--vurgu` | `#38705f` | `#7cb5a7` |
-| Rafta | `--yesil` | `#36704a` | `#86c19a` |
-| Ödünçte | `--amber` | `#86590f` | `#d6b06c` |
-| Favori | `--kalp` | `#b04458` | `#df8796` |
+| Zemin | `--zemin` | `#F5F1E8` | `#171512` |
+| Yüzey | `--yuzey` | `#FBF8F2` | `#1F1C18` |
+| Ana metin | `--metin` | `#2A2622` | `#E9E3D8` |
+| Soluk metin | `--metin-3` | `#6B6359` | `#9A9184` |
+| Çizgi | `--cizgi` | `#E3DCCD` | `#332E27` |
+| Vurgu | `--vurgu` | `#2E4F8A` | `#9DB7E8` |
+| Rafta | `--yesil` | `#2F6B45` | `#8CC49E` |
+| Ödünçte | `--amber` | `#8A5A0B` | `#DDB36A` |
+| Favori | `--kalp` | `#B03A52` | `#E68C9E` |
 
-Tüm metin renkleri WCAG AA sınırını (4,5:1) geçer; en düşük değer açık temada 4,71, koyu temada 4,77'dir. Ölçümler: [Test Raporu](Test-Raporu.md), bölüm 4.
+Tüm metin renkleri WCAG AA sınırını (4,5:1) geçer; en düşük metin kontrastı açık temada 4,88 (ödünçte etiketi kendi zemininde) ve koyu temada 5,02'dir. Ölçümler [DESIGN.md](../DESIGN.md) bölüm 3'tedir.
 
 ### Tipografi
 
 | Kullanım | Yazı tipi | Masaüstü | Telefon |
 |----------|-----------|----------|---------|
-| Logo ve kitap adı (pencere) | Lora, serif | 19 / 25 piksel | 19 / 19 piksel |
+| Logo ve kitap adı (pencere) | Fraunces, serif | 28 piksel | 21 piksel |
 | Gövde metni | Inter, sans-serif | 15 piksel | 14,5 piksel |
-| Kart başlığı | Inter, kalın | 14,5 piksel | 15 piksel |
+| Kart başlığı | Inter, kalın | 15 piksel | 15 piksel |
 | Kart yazarı | Inter | 13 piksel | 14 piksel |
 | Durum etiketi | Inter | 12,5 piksel | 13 piksel |
-| Özet | Inter, satır yüksekliği 1,7 | 15,5 piksel | 15 piksel |
+| Özet | Inter, satır yüksekliği 1,7 | 16 piksel | 15 piksel |
 
 Telefonda kart yazıları masaüstünden büyüktür, çünkü K1 küçük yazıdan yorulduğunu söylemiştir ve telefon görüşmelerde ana cihaz olarak çıkmıştır.
 
@@ -73,7 +79,7 @@ Telefonda kart yazıları masaüstünden büyüktür, çünkü K1 küçük yazı
 | Ayrı sayfa yerine açılır pencere | Kullanıcı listedeki yerini kaybetmez; proje isteği |
 | Bilgiler kapağın yanında | Proje isteği |
 | Telefonda alttan açılır | Kapatma ve eylemler başparmağa yakın kalır (varsayım; telefonda test edilmedi) |
-| Kapak başlığı açık tonlu zeminde | Koyu kapaklar sade görünümle uyuşmuyordu; kontrast en az 7,03 |
+| Kapak başlığı açık tonlu zeminde | Kapak bir kitap gibi görünsün diye koyu sırt şeridi ve yazar adı eklendi; kontrast en az 4,5:1 |
 
 ### Filtreler
 
@@ -141,5 +147,6 @@ Bu değişiklikler kullanıcıyla yeniden test edilmemiştir.
 | Yazım önerisi önemli öncelikte | Daha düşük öncelikte | İki katılımcı da kitap adını bildiğini söyledi |
 | Filtre düğmesi sonuç sayısının sağında, düz görünümde | Vurgulu ve solda | Kullanılabilirlik testi |
 | "Sadece rafta olanlar" panelin altında | Panelin üstünde | Kullanılabilirlik testi |
+| Yeşil vurgu, Lora, düz renkli kapak, "Kütüphane" adı | Rafine adı ve logosu; mürekkep mavisi vurgu, sıcak kâğıt zemin, Fraunces; kitap görünümlü kapak | Ürüne ayırt edici bir kimlik kazandırmak; göz yormama ilkesi korunarak renkler yeniden ölçüldü. Kullanıcıyla yeniden test edilmedi |
 
 Eski arayüzün ekran görüntüsü saklanmadığı için önceki durum metinle anlatılmıştır.

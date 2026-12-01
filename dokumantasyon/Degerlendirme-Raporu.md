@@ -1,6 +1,6 @@
 # Kısa Değerlendirme Raporu
 
-**Proje:** Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
+**Proje:** Rafine – Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
 **Ders:** BM 433 – İnsan-Bilgisayar Etkileşimi
 
 ## 1. Sonuç

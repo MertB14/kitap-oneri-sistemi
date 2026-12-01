@@ -545,6 +545,7 @@ function kapakHtml(kitap) {
   return `
     <span class="kapak" style="--ton:${kitapTonu(kitap)}" aria-hidden="true">
       <span class="kapak-baslik">${kac(kitap.baslik)}</span>
+      <span class="kapak-yazar">${kac(kitap.yazar)}</span>
     </span>`;
 }
 

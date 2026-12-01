@@ -1,4 +1,10 @@
-# Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
+<img src="assets/logo-yatay.svg" alt="Rafine" height="48">
+
+# Rafine
+
+Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
+
+*Kitabını bul, sıradakini keşfet.*
 
 BM 433 İnsan-Bilgisayar Etkileşimi dersi için geliştirilen bir web prototipi. Okurlar kitap arar, filtreler, kitabın özetini ve ödünç durumunu görür, favorilerini saklar ve kendilerine uygun öneriler alır.
 
@@ -29,6 +35,10 @@ Kitaba tıklanınca açılan pencerede kapak, temel bilgiler, ödünç durumu, k
 - "Ödünç al" bir benzetimdir; gerçek bir kütüphane sistemine bağlı değildir.
 - Hesap yoktur. Favoriler, ödünçler, geçmiş ve tema yalnızca o tarayıcıda (`localStorage`) tutulur, başka cihaza taşınmaz. Tarayıcının site verileri silinirse kaybolur.
 
+## Tasarım sistemi
+
+Tasarım token'ları ve kuralları [DESIGN.md](DESIGN.md) dosyasındadır; awesome-design-md yapısını izler.
+
 ## Klasör yapısı
 
 ```
@@ -36,6 +46,8 @@ index.html         Sayfa yapısı
 css/style.css      Tasarım: renk değişkenleri, bileşenler, duyarlı yerleşim
 js/data.js         Kitap verisi
 js/app.js          Arama, filtre, öneri, keşif kuyruğu ve arayüz davranışı
+assets/            Logo ve favicon dosyaları
+DESIGN.md          Tasarım sistemi: renk, yazı ve bileşen kuralları
 dokumantasyon/     Proje belgeleri ve ekran görüntüleri
 ```
 

@@ -112,6 +112,8 @@ Tüm sekmeler 320, 360 ve 390 piksel genişlikte kaydırma olmadan sığar.
 
 ### Kontrast (WCAG AA sınırı 4,5:1)
 
+> Bu tablo 02/11/2026'daki eski renk paletine aittir. Rafine paletinin ölçümleri [DESIGN.md](../DESIGN.md) bölüm 3'tedir.
+
 | Öğe | Açık tema | Koyu tema |
 |-----|-----------|-----------|
 | Kart başlığı | 12,65 | 11,32 |

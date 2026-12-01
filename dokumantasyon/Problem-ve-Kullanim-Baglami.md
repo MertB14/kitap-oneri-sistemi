@@ -1,6 +1,6 @@
 # Problem ve Kullanım Bağlamı
 
-**Proje:** Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
+**Proje:** Rafine – Kütüphane Akıllı Arama ve Kitap Öneri Sistemi
 **Ders:** BM 433 – İnsan-Bilgisayar Etkileşimi
 
 > **Kanıt durumu:** Problem tanımı ilk olarak varsayımlarla yazılmış, ardından 2 kullanıcı görüşmesine göre düzeltilmiştir ([Kullanıcı Görüşmeleri](Kullanici-Gorusmeleri.md)). İki katılımcı da 18–24 yaşındadır; bulgular genellenemez. Belgeler, uygulamanın ilk sürümleri yazıldıktan sonra hazırlanmıştır.

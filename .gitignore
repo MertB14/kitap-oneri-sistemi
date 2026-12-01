@@ -25,3 +25,6 @@ ham-notlar/
 node_modules/
 *.log
 *.tmp
+
+# Claude Code yerel ayarları
+.claude/
